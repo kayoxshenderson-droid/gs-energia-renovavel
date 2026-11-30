@@ -124,3 +124,7 @@ As respostas são **geradas a partir da mesma análise** (`comparacao.comparar`)
 ## Referências e limitações
 
 Fontes em [docs/05_referencias.md](docs/05_referencias.md) e limites em [docs/06_limitacoes.md](docs/06_limitacoes.md). **Todos os valores são estimativas para um perfil típico, não resultados garantidos.**
+
+## Licença
+
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
